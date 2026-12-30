@@ -1,0 +1,6 @@
+float=float(input("Enter a floating-point number: "))
+int=int(input("Enter an integer: "))
+str=input("Enter a string: ")
+print("The value of float is:", float)
+print("The value of int is:", int) 
+print("The value of str is:", str)
